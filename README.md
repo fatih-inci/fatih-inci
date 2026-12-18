@@ -17,11 +17,11 @@ The Popupsmart code lives in private repositories. The pinned repos below are sm
 ## Recent writing
 
 <!-- BLOG-POST-LIST:START -->
+- [Does Claude Skip Steps in a Long Skill?](https://fatihinci.com/blog/does-claude-skip-skill-steps/)
 - [Is Bun or Deno Slow to Start on AWS Lambda?](https://fatihinci.com/blog/bun-or-deno-slow-start-aws-lambda/)
 - [Which Language Is Fastest and Cheapest on AWS Lambda?](https://fatihinci.com/blog/fastest-cheapest-language-aws-lambda/)
 - [Which 6 Docs Should You Write Before an LLM Builds Your App?](https://fatihinci.com/blog/project-docs-for-llm-coding/)
 - [What Is an Idempotency Key, and Why Do APIs Need It?](https://fatihinci.com/blog/what-is-an-idempotency-key/)
-- [How Do You Switch Claude Code and Codex Accounts?](https://fatihinci.com/blog/claude-code-codex-multiple-accounts/)
 <!-- BLOG-POST-LIST:END -->
 
 More at [fatihinci.com](https://fatihinci.com).
